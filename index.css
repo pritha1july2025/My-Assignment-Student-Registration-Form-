@@ -1,0 +1,122 @@
+ body {
+   font-family: Arial, sans-serif;
+   margin: 20px;
+   background: linear-gradient(60deg, rgb(225, 240, 229), rgb(131, 229, 144), rgba(8, 124, 23));
+ }
+
+ header {
+   text-align: center;
+   margin-bottom: 20px;
+ }
+
+ /* form styling */
+ form {
+   background: #d1ecd5;
+   padding: 15px;
+   border-radius: 5px;
+   box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+ }
+
+
+ label {
+   display: inline-block;
+   width: 120px;
+ }
+
+ input {
+   padding: 5px;
+   margin: 5px 0;
+   border: 1px solid black
+ }
+
+ html {
+   scroll-behavior: smooth;
+
+ }
+
+ .navbar ul li a:hover {
+   cursor: pointer;
+   text-shadow: 0px 2px 5px whitesmoke;
+   transform: translateY(-5px);
+   box-shadow: 0px 0px 20px rgb(149, 205, 161),
+     0px 0px 20px rgb(126, 226, 161),
+     0px 0px 10px rgb(132, 225, 174),
+     0px 0px 10px rgb(116, 213, 169);
+ }
+
+ input:hover {
+   cursor: pointer;
+   text-shadow: 0px 2px 5px whitesmoke;
+   transform: translateY(-5px);
+   box-shadow: 0px 0px 20px rgb(149, 205, 161),
+     0px 0px 20px rgb(126, 226, 161),
+     0px 0px 10px rgb(132, 225, 174),
+     0px 0px 10px rgb(116, 213, 169);
+ }
+
+ button {
+   color: white;
+   padding: 8px 15px;
+   border: none;
+   border-radius: 4px;
+   cursor: pointer;
+   background: linear-gradient(55deg, rgb(95, 209, 97), rgb(196, 234, 202));
+ }
+
+ button:hover {
+   background: #dce8e4;
+   text-shadow: 0px 2px 5px whitesmoke;
+   color: black;
+   box-shadow: 0px 0px 20px rgb(149, 205, 161),
+     0px 0px 20px rgb(126, 226, 161),
+     0px 0px 10px rgb(132, 225, 174),
+     0px 0px 10px rgb(116, 213, 169);
+ }
+
+ /* table styling */
+ table {
+   width: 100%;
+   margin-top: 20px;
+   border-collapse: collapse;
+   background: #d1ecd5;
+ }
+
+ th,
+ td {
+   border: 1px solid #ddd;
+   padding: 10px;
+   text-align: center;
+ }
+
+ th {
+   background: #d1ecd5;
+ }
+
+ th,
+ td:hover {
+   cursor: pointer;
+ }
+
+ @media(max-width:640px) {
+
+   form,
+   table {
+     font-size: 12px;
+   }
+ }
+
+ @media(min-width:640px) and (max-width) {
+
+   form,
+   table {
+     font-size: 16px;
+   }
+ }
+
+ @media(min-width:1025px) {
+
+   form,
+   table {
+     font-size: 18px;
+   }
+ }
